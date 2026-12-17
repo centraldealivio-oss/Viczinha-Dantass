@@ -1,0 +1,6 @@
+{
+  "name": "Antes da Explosão - Quebre Padrões Relacionais",
+  "description": "Página de vendas e oferta persuasiva focada na dor e neurociência das reações emocionais em relacionamentos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

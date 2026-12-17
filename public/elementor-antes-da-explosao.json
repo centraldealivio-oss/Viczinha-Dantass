@@ -1,0 +1,406 @@
+{
+  "version": "0.4",
+  "title": "Antes da Explosao - Landing Page Elementor",
+  "type": "page",
+  "author": "Central de Alivio",
+  "page_settings": {
+    "post_title": "Antes da Explosão - Landing Page",
+    "template": "elementor_canvas",
+    "background_background": "classic",
+    "background_color": "#050505"
+  },
+  "content": [
+    {
+      "id": "sec_hero",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#050505",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "bottom": "60",
+          "left": "20",
+          "right": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "col_hero",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "badge_hero",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "A RAÍZ NEUROBIOLÓGICA DAS SUAS BRIGAS E DO CIÚME",
+                "header_size": "h6",
+                "align": "center",
+                "title_color": "#ef4444"
+              }
+            },
+            {
+              "id": "title_hero",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Seu cérebro escolhe sempre a mesma briga, o mesmo ciúme e o mesmo afastamento — e quase ninguém te conta por quê.",
+                "header_size": "h1",
+                "align": "center",
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "sub_hero",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align: center; color: #a1a1aa; font-size: 16px;\">Sabe aquele nó sufocante no peito, as palavras ditas no impulso que você se arrepende 5 minutos depois, e a sensação assustadora de que você está estragando a pessoa que ama? Isso não é falta de amor — é um padrão neurobiológico automático.</p>"
+              }
+            },
+            {
+              "id": "vsl_video",
+              "elType": "widget",
+              "widgetType": "video",
+              "settings": {
+                "video_type": "youtube",
+                "youtube_url": "https://www.youtube.com/watch?v=XHOmBV4js_E",
+                "image_overlay": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/dz6cf54zs564c-1.jpg"
+                },
+                "show_image_overlay": "yes"
+              }
+            },
+            {
+              "id": "cta_hero_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "QUERO SABER QUAL É O MEU PADRÃO — R$ 17,90",
+                "link": {
+                  "url": "https://compraonlineseguura.com/c/30c3d0348e"
+                },
+                "align": "center",
+                "background_color": "#dc2626"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_comparison",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0a0a0a",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "bottom": "60",
+          "left": "20",
+          "right": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "col_comp",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "comp_badge",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "O IMPACTO DA SUA DECISÃO HOJE",
+                "header_size": "h6",
+                "align": "center",
+                "title_color": "#ef4444"
+              }
+            },
+            {
+              "id": "comp_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Qual dessas duas vidas você prefere viver no seu relacionamento daqui a 30 dias?",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "comp_text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<div style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; margin-top: 30px; color: #ffffff;\"><div style=\"background: #0a0a0a; border: 1px solid rgba(220, 38, 38, 0.4); padding: 24px; border-radius: 12px;\"><h3 style=\"color: #ef4444; font-size: 20px; font-weight: bold; margin-bottom: 12px;\">CAMINHO A: SEM O MÉTODO</h3><ul style=\"line-height: 1.8; font-size: 14px; color: #d4d4d8;\"><li>❌ Brigas semanais repetitivas pelos mesmos motivos fúteis.</li><li>❌ Ressaca moral pós-explosão de ter gritado ou xingado.</li><li>❌ Ciúme paranoico e investigativo que esgota sua energia.</li><li>❌ Silêncios de dias e distanciamento afetivo.</li><li>❌ Risco real de término definitivo do relacionamento.</li></ul></div><div style=\"background: #0a0a0a; border: 1px solid rgba(220, 38, 38, 0.8); padding: 24px; border-radius: 12px;\"><h3 style=\"color: #ffffff; font-size: 20px; font-weight: bold; margin-bottom: 12px;\">CAMINHO B: COM O MÉTODO</h3><ul style=\"line-height: 1.8; font-size: 14px; color: #ffffff;\"><li>✓ Percepção imediata do gatilho antes de explodir.</li><li>✓ Conversas adultas e calmas sem perder a razão.</li><li>✓ Segurança no peito e paz em relação ao ciúme doentio.</li><li>✓ Conexão emocional e intimidade renovada.</li><li>✓ Orgulho do seu autocontrole emocional e maturidade.</li></ul></div></div>"
+              }
+            },
+            {
+              "id": "cta_comp_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "ESCOLHO O CAMINHO B — QUERO ACESSO POR R$ 17,90",
+                "link": {
+                  "url": "https://compraonlineseguura.com/c/30c3d0348e"
+                },
+                "align": "center",
+                "background_color": "#dc2626"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_modules",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#050505",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "bottom": "60",
+          "left": "20",
+          "right": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "col_modules",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "mod_badge",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "O PACOTE COMPLETO DE TRANSFORMAÇÃO",
+                "header_size": "h6",
+                "align": "center",
+                "title_color": "#ef4444"
+              }
+            },
+            {
+              "id": "mod_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Tudo o que você vai receber para desarmar as brigas na prática",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "main_ebook_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/ChatGPT-Image-25-de-jul.-de-2026-00_26_48.png"
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "bonuses_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "3 BÔNUS EXCLUSIVOS INCLUSOS GRATUITAMENTE",
+                "header_size": "h3",
+                "align": "center",
+                "title_color": "#fbbf24"
+              }
+            },
+            {
+              "id": "bonus_1_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/ChatGPT-Image-25-de-jul.-de-2026-00_26_53.png"
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "bonus_2_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/ChatGPT-Image-25-de-jul.-de-2026-00_26_57.png"
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "bonus_3_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/ChatGPT-Image-25-de-jul.-de-2026-00_29_18.png"
+                },
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_author",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#0a0a0a",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "bottom": "60",
+          "left": "20",
+          "right": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "col_author",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "author_img",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://centraldealivio.com.br/wp-content/uploads/2026/07/Captura-de-tela-2026-07-22-224407-2-1.png"
+                },
+                "align": "center"
+              }
+            },
+            {
+              "id": "author_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Quem escreveu o 'Antes da Explosão'",
+                "header_size": "h2",
+                "align": "center",
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "author_sub",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Isabella Xavier — Especialista em Neurociência Comportamental",
+                "header_size": "h4",
+                "align": "center",
+                "title_color": "#ef4444"
+              }
+            },
+            {
+              "id": "author_bio",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p style=\"text-align: center; color: #d4d4d8; font-size: 15px; max-width: 700px; margin: 0 auto;\">Isabella Xavier estudou neurociência comportamental e psicologia aplicada à tomada de decisão. O método <em>Antes da Explosão</em> nasceu de uma pergunta simples que intrigou sua carreira: <strong>'Por que a gente sabe exatamente o que deveria fazer, e mesmo assim continua fazendo o oposto na hora da raiva?'</strong><br><br>A partir de anos de análise de padrões de resposta emocional e neurobiologia do apego, ela criou um material direto que já ajudou centenas de leitores a enxergar o motivo real por trás de suas reações automáticas.</p>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec_pricing",
+      "elType": "section",
+      "isInner": false,
+      "settings": {
+        "background_background": "classic",
+        "background_color": "#050505",
+        "padding": {
+          "unit": "px",
+          "top": "60",
+          "bottom": "60",
+          "left": "20",
+          "right": "20"
+        }
+      },
+      "elements": [
+        {
+          "id": "col_pricing",
+          "elType": "column",
+          "isInner": false,
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "price_badge",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "PREÇO PROMOCIONAL POR TEMPO LIMITADO",
+                "header_size": "h6",
+                "align": "center",
+                "title_color": "#ef4444"
+              }
+            },
+            {
+              "id": "price_title",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "DE R$ 47,86 POR APENAS R$ 17,90",
+                "header_size": "h1",
+                "align": "center",
+                "title_color": "#ffffff"
+              }
+            },
+            {
+              "id": "cta_price_btn",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "SIM! QUERO MINHA CONDIÇÃO ESPECIAL POR R$ 17,90",
+                "link": {
+                  "url": "https://compraonlineseguura.com/c/30c3d0348e"
+                },
+                "align": "center",
+                "background_color": "#dc2626"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

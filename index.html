@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
+  <meta name="description" content="Victoria Dantas — Perfil privado +18. Acesso vitalício em pagamento único ao acervo exclusivo, com entrega imediata e discrição absoluta.">
+  <title>Victoria Dantas — Perfil Privado (+18)</title>
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #0E0B0D;
+      --surface: #140F12;
+      --wine: #5B1A2B;
+      --gold: #C9A66B;
+      --gold-bright: #E2C48D;
+      --gold-line: rgba(201, 166, 107, 0.2);
+      --gold-line-strong: rgba(201, 166, 107, 0.5);
+      --ivory: #F4EFEA;
+      --muted: rgba(244, 239, 234, 0.74);
+      --subtle: rgba(244, 239, 234, 0.5);
+
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ivory);
+    }
+
+    body {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.68;
+      letter-spacing: 0.01em;
+      background-color: var(--bg);
+      color: var(--ivory);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    body.gate-locked { overflow: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    img { display: block; max-width: 100%; }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .wrap {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Botões limpos sem caixa alta agressiva */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease), background-color 180ms var(--ease), border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #D8B982 0%, #C9A66B 58%, #B58F52 100%);
+      color: #0E0B0D;
+      border: 1px solid var(--gold-bright);
+      box-shadow: 0 8px 26px rgba(201, 166, 107, 0.16);
+    }
+
+    .btn-gold:hover {
+      background: linear-gradient(135deg, #E5C995 0%, #D4B277 100%);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(201, 166, 107, 0.26);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold-line-strong);
+      color: var(--ivory);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--gold);
+      background-color: rgba(201, 166, 107, 0.08);
+      transform: translateY(-2px);
+    }
+
+    .btn-full { width: 100%; }
+
+    .btn-checkout {
+      min-height: 54px;
+      padding: 14px 26px;
+      gap: 10px;
+      font-size: 0.94rem;
+      letter-spacing: 0.01em;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 12px 30px rgba(201, 166, 107, 0.24);
+    }
+
+    .btn-checkout:hover {
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 16px 38px rgba(201, 166, 107, 0.34);
+    }
+
+    .btn-checkout svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+      transition: transform 180ms var(--ease);
+    }
+
+    .btn-checkout:hover svg {
+      transform: translateX(3px);
+    }
+
+    /* ========================================================================
+       1. PORTÃO +18
+       ======================================================================== */
+    .age-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at 50% 24%, rgba(91, 26, 43, 0.45), transparent 64%),
+        var(--bg);
+    }
+
+    .age-gate[hidden], #site-wrapper[hidden] { display: none; }
+
+    .age-card {
+      position: relative;
+      width: 100%;
+      max-width: 430px;
+      background: linear-gradient(165deg, rgba(91, 26, 43, 0.24) 0%, var(--surface) 48%);
+      border: 1px solid var(--gold-line-strong);
+      border-radius: 10px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: 0 32px 72px rgba(0, 0, 0, 0.78);
+    }
+
+    .age-mark {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 1.9rem;
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .age-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.55rem, 3.2vw, 1.95rem);
+      font-weight: 500;
+      line-height: 1.22;
+      margin-bottom: 12px;
+      text-wrap: balance;
+    }
+
+    .age-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+
+    .age-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* ========================================================================
+       HEADER MINIMALISTA (3 ZONAS)
+       ======================================================================== */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(14, 11, 13, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--gold-line);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      height: 62px;
+    }
+
+    .wordmark {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .top-nav {
+      display: none;
+      align-items: center;
+      gap: 30px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .top-nav a {
+      position: relative;
+      padding: 4px 0;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 180ms var(--ease);
+    }
+
+    .top-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background-color: var(--gold);
+      transform: scaleX(0);
+      transition: transform 200ms var(--ease);
+    }
+
+    .top-nav a:hover { color: var(--ivory); }
+    .top-nav a:hover::after { transform: scaleX(1); }
+
+    .top-cta {
+      min-height: 38px;
+      padding: 8px 18px;
+      font-size: 0.82rem;
+    }
+
+    /* ========================================================================
+       2. PERFIL ESTILO PRIVACY (CLEAN, DIRETO E ELEGANTE)
+       ======================================================================== */
+    .profile-shell {
+      padding: 28px 0 36px;
+    }
+
+    .profile-card {
+      background-color: var(--surface);
+      border: 1px solid var(--gold-line);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+    }
+
+    .profile-cover {
+      height: 152px;
+      background:
+        radial-gradient(ellipse 78% 95% at 50% 15%, rgba(91, 26, 43, 0.72), rgba(14, 11, 13, 0.96)),
+        var(--bg);
+      border-bottom: 1px solid var(--gold-line);
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 14px 22px;
+    }
+
+    .cover-caption {
+      font-size: 0.78rem;
+      color: var(--gold);
+      opacity: 0.88;
+    }
+
+    .profile-head {
+      padding: 0 24px 32px;
+      text-align: center;
+    }
+
+    .profile-avatar {
+      width: 108px;
+      height: 108px;
+      margin: -54px auto 16px;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 0 5px var(--surface), 0 16px 34px rgba(0, 0, 0, 0.65);
+      overflow: hidden;
+      background-color: var(--surface);
+      position: relative;
+      z-index: 2;
+    }
+
+    .profile-avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .profile-name-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .profile-name {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4.5vw, 3rem);
+      font-weight: 500;
+      line-height: 1.06;
+      letter-spacing: -0.01em;
+      text-wrap: balance;
+    }
+
+    .verified-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .profile-handle {
+      font-size: 0.88rem;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    .profile-bio {
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 48ch;
+      margin: 0 auto 18px;
+    }
+
+    .profile-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      font-size: 0.84rem;
+      color: var(--subtle);
+    }
+
+    .profile-meta strong {
+      color: var(--ivory);
+      font-weight: 500;
+    }
+
+    /* ========================================================================
+       3. ASSINATURA VITALÍCIA (CLEAN E DIRETA)
+       ======================================================================== */
+    .offer-strip {
+      padding: 30px 24px 34px;
+      background: linear-gradient(140deg, rgba(91, 26, 43, 0.28) 0%, var(--surface) 64%);
+      border-top: 1px solid var(--gold-line);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .offer-kicker {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .offer-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      font-weight: 500;
+      line-height: 1.14;
+      margin-bottom: 14px;
+      text-wrap: balance;
+    }
+
+    .offer-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .offer-points li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .offer-check {
+      width: 16px;
+      height: 16px;
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 4px;
+    }
+
+    .offer-cta-col {
+      text-align: center;
+      padding-top: 22px;
+      border-top: 1px solid var(--gold-line);
+    }
+
+    .price-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .price-value {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: clamp(2.8rem, 4.8vw, 3.5rem);
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--gold);
+      line-height: 1.04;
+      margin: 6px 0;
+    }
+
+    .price-note {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .checkout-trust {
+      margin-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--subtle);
+    }
+
+    .checkout-trust svg {
+      width: 13px;
+      height: 13px;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ========================================================================
+       4. FEED PRIVADO DE PRÉVIAS (BORRÃO PERMANENTE)
+       ======================================================================== */
+    .feed-section {
+      padding: 12px 0 68px;
+    }
+
+    .feed-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--gold-line);
+      padding-bottom: 14px;
+    }
+
+    .feed-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.8vw, 1.95rem);
+      font-weight: 500;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    .feed-note {
+      font-size: 0.82rem;
+      color: var(--gold);
+    }
+
+    .feed-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    .post-card {
+      background-color: var(--surface);
+      border: 1px solid var(--gold-line);
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 180ms var(--ease), border-color 180ms var(--ease);
+    }
+
+    .post-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold-line-strong);
+    }
+
+    .post-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid rgba(201, 166, 107, 0.12);
+    }
+
+    .post-author {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .post-mini-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--gold);
+      overflow: hidden;
+      flex-shrink: 0;
+      background-color: var(--surface);
+    }
+
+    .post-mini-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+    }
+
+    .post-author-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ivory);
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .post-author-handle {
+      font-size: 0.76rem;
+      color: var(--subtle);
+    }
+
+    .post-type {
+      font-size: 0.78rem;
+      color: var(--gold);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .photo-slot {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      overflow: hidden;
+      background: linear-gradient(160deg, rgba(91, 26, 43, 0.7) 0%, #140F12 64%, rgba(201, 166, 107, 0.18) 100%);
+      cursor: pointer;
+    }
+
+    .photo-slot-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      filter: blur(24px) brightness(0.62) saturate(0.84);
+      transform: scale(1.12);
+      user-select: none;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+
+    .photo-slot-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 20px;
+      text-align: center;
+      background: radial-gradient(circle at center, rgba(14, 11, 13, 0.54) 0%, rgba(14, 11, 13, 0.34) 100%);
+    }
+
+    .photo-slot-icon {
+      width: 26px;
+      height: 26px;
+      color: var(--gold);
+    }
+
+    .photo-slot-label {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 500;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    .photo-slot-hint {
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-line-strong);
+      padding-bottom: 2px;
+    }
+
+    .post-foot {
+      padding: 13px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid rgba(201, 166, 107, 0.12);
+    }
+
+    .post-unlock-link {
+      color: var(--gold);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .trust-line {
+      margin-top: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* ========================================================================
+       RODAPÉ & POLÍTICAS COMPACTAS
+       ======================================================================== */
+    .footer {
+      border-top: 1px solid var(--gold-line);
+      padding: 38px 0 46px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(201, 166, 107, 0.14);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    .legal-compact {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .legal-compact details {
+      border: 1px solid rgba(201, 166, 107, 0.16);
+      border-radius: 8px;
+      padding: 12px 16px;
+      background-color: var(--surface);
+    }
+
+    .legal-compact summary {
+      cursor: pointer;
+      color: var(--gold);
+      font-weight: 500;
+      list-style: none;
+    }
+
+    .legal-compact details p {
+      margin-top: 8px;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .footer-meta {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.78rem;
+      color: var(--subtle);
+    }
+
+    .footer-meta strong { color: var(--gold); font-weight: 500; }
+    .footer-meta a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Animação leve */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 500ms var(--ease), transform 500ms var(--ease);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .btn, .post-card, .top-nav a::after { transition: none; }
+    }
+
+    /* ========================================================================
+       DESKTOP
+       ======================================================================== */
+    @media (min-width: 740px) {
+      .top-nav { display: flex; }
+      .profile-cover { height: 205px; padding: 18px 34px; }
+      .profile-head { padding: 0 40px 36px; }
+      .profile-avatar { width: 124px; height: 124px; margin: -62px auto 18px; }
+      .offer-strip {
+        grid-template-columns: 1.25fr 0.75fr;
+        padding: 36px 40px;
+        gap: 40px;
+      }
+      .offer-cta-col {
+        padding-top: 0;
+        padding-left: 36px;
+        border-top: none;
+        border-left: 1px solid var(--gold-line);
+      }
+      .feed-grid { grid-template-columns: repeat(2, 1fr); gap: 22px; }
+      .legal-compact { grid-template-columns: repeat(3, 1fr); }
+      .footer-row { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+  </style>
+</head>
+<body class="gate-locked">
+
+  <!-- 1. PORTÃO +18 -->
+  <div id="age-gate" class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-card">
+      <span class="age-mark" data-brand-name>Victoria Dantas</span>
+      <h2 id="age-title" class="age-title">Este site contém conteúdo para maiores de 18 anos</h2>
+      <p class="age-desc">Confirme sua idade para entrar no perfil privado.</p>
+      <div class="age-actions">
+        <button id="age-confirm" type="button" class="btn btn-gold btn-full">
+          Tenho 18 anos ou mais — Entrar
+        </button>
+        <a href="https://www.google.com" class="btn btn-outline btn-full">Sair</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div id="site-wrapper" hidden>
+
+    <header class="top-bar">
+      <div class="wrap top-bar-inner">
+        <a href="#topo" class="wordmark" data-brand-name>Victoria Dantas</a>
+        <nav class="top-nav" aria-label="Navegação">
+          <a href="#topo">Perfil</a>
+          <a href="#acesso">Assinatura</a>
+          <a href="#previa">Mídias</a>
+        </nav>
+        <a href="#acesso" class="btn btn-gold top-cta">Assinar VIP</a>
+      </div>
+    </header>
+
+    <main id="topo">
+
+      <!-- 2. PERFIL ESTILO PRIVACY + ASSINATURA VITALÍCIA -->
+      <section class="profile-shell">
+        <div class="wrap">
+          <div class="profile-card reveal">
+            <div class="profile-cover">
+              <span class="cover-caption">Perfil oficial · +18</span>
+            </div>
+
+            <div class="profile-head">
+              <div class="profile-avatar">
+                <img class="profile-avatar-img" src="./assets/aistudio/image_3c48cea5.png" alt="Foto de perfil de Victoria Dantas" width="248" height="248" referrerpolicy="no-referrer">
+              </div>
+
+              <div class="profile-name-row">
+                <h1 class="profile-name" data-brand-name>Victoria Dantas</h1>
+                <svg class="verified-icon" viewBox="0 0 24 24" fill="currentColor" aria-label="Perfil verificado">
+                  <path d="M12 2.25l2.38 1.9 3.04-.27.85 2.93 2.7 1.41-.58 3 1.82 2.44-1.82 2.44.58 3-2.7 1.41-.85 2.93-3.04-.27L12 21.75l-2.38-1.9-3.04.27-.85-2.93-2.7-1.41.58-3L1.79 13.34l1.82-2.44-.58-3 2.7-1.41.85-2.93 3.04.27L12 2.25zm-1.15 12.6l5.35-5.35-1.15-1.15-4.2 4.2-2.05-2.05-1.15 1.15 3.2 3.2z"/>
+                </svg>
+              </div>
+              <p class="profile-handle">@victoriadantas</p>
+
+              <p class="profile-bio">
+                Meu grupo privado no Telegram, fora das redes abertas. Ao pagar, você é direcionado automaticamente para o grupo VIP com todos os ensaios e atualizações.
+              </p>
+
+              <div class="profile-meta">
+                <span><strong>Grupo VIP no Telegram</strong> na hora</span>
+                <span aria-hidden="true">·</span>
+                <span><strong>Atualizações</strong> incluídas para sempre</span>
+                <span aria-hidden="true">·</span>
+                <span><strong>Sigilo total</strong> na fatura</span>
+              </div>
+            </div>
+
+            <!-- BLOCO DE ASSINATURA VITALÍCIA -->
+            <div id="acesso" class="offer-strip">
+              <div>
+                <span class="offer-kicker">Grupo VIP no Telegram · Acesso vitalício</span>
+                <h2 class="offer-title">Entre agora para o grupo VIP</h2>
+                <ul class="offer-points">
+                  <li>
+                    <svg class="offer-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Direcionamento automático para o grupo no Telegram após o pagamento</span>
+                  </li>
+                  <li>
+                    <svg class="offer-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Todo o acervo e futuras atualizações liberados dentro do grupo</span>
+                  </li>
+                  <li>
+                    <svg class="offer-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="20 6 9 17 4 12"/>
+                    </svg>
+                    <span>Pagamento único sem mensalidades e com fatura discreta</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="offer-cta-col">
+                <span class="price-label">Passe definitivo</span>
+                <span class="price-value" id="lifetime-price">R$ 17,90</span>
+                <span class="price-note">Pagamento único · Acesso ao Telegram VIP</span>
+
+                <a href="https://go.pepperpay.com.br/zkwej" class="btn btn-gold btn-full btn-checkout checkout-link" target="_blank" rel="noopener noreferrer">
+                  <span>Assinar agora · <span id="checkout-price">R$ 17,90</span></span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14"/>
+                    <path d="m12 5 7 7-7 7"/>
+                  </svg>
+                </a>
+
+                <p class="checkout-trust">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="4" y="11" width="16" height="10" rx="2"/>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                  </svg>
+                  <span>Pix imediato · Cartão · Acesso automático ao Telegram</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FEED DE MÍDIAS BLOQUEADAS (BORRÃO PERMANENTE ESTILO PRIVACY) -->
+      <section id="previa" class="feed-section">
+        <div class="wrap">
+          <div class="feed-bar reveal">
+            <h2 class="feed-title">Prévias do grupo VIP</h2>
+            <p class="feed-note">Conteúdo protegido · Liberado no Telegram após pagar</p>
+          </div>
+
+          <div class="feed-grid">
+            <article class="post-card reveal" data-category="fotos">
+              <div class="post-head">
+                <div class="post-author">
+                  <span class="post-mini-avatar">
+                    <img src="./assets/aistudio/image_3c48cea5.png" alt="Victoria Dantas" loading="lazy" width="68" height="68" referrerpolicy="no-referrer">
+                  </span>
+                  <div>
+                    <div class="post-author-name" data-brand-name>Victoria Dantas</div>
+                    <div class="post-author-handle">@victoriadantas</div>
+                  </div>
+                </div>
+                <span class="post-type">Ensaio · Fotos</span>
+              </div>
+
+              <a href="#acesso" class="photo-slot" aria-label="Publicação bloqueada Série Velvet — assinar para liberar">
+                <img class="photo-slot-img" src="./src/assets/images/vic_preview_velvet_1797480692964.jpg" alt="Prévia protegida Série Velvet de Victoria Dantas" loading="lazy" width="600" height="750" referrerpolicy="no-referrer">
+                <span class="photo-slot-overlay" aria-hidden="true">
+                  <svg class="photo-slot-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="11" width="16" height="10" rx="2"/>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                  </svg>
+                  <span class="photo-slot-label">Série Velvet</span>
+                  <span class="photo-slot-hint">Assine e libere</span>
+                </span>
+              </a>
+
+              <div class="post-foot">
+                <span>Exclusivo do perfil VIP</span>
+                <a href="#acesso" class="post-unlock-link">Liberar acesso</a>
+              </div>
+            </article>
+
+            <article class="post-card reveal" data-category="videos">
+              <div class="post-head">
+                <div class="post-author">
+                  <span class="post-mini-avatar">
+                    <img src="./assets/aistudio/image_3c48cea5.png" alt="Victoria Dantas" loading="lazy" width="68" height="68" referrerpolicy="no-referrer">
+                  </span>
+                  <div>
+                    <div class="post-author-name" data-brand-name>Victoria Dantas</div>
+                    <div class="post-author-handle">@victoriadantas</div>
+                  </div>
+                </div>
+                <span class="post-type">Registro · Vídeo</span>
+              </div>
+
+              <a href="#acesso" class="photo-slot" aria-label="Publicação bloqueada Série Satin — assinar para liberar">
+                <img class="photo-slot-img" src="./src/assets/images/vic_preview_satin_1797480693326.jpg" alt="Prévia protegida Série Satin de Victoria Dantas" loading="lazy" width="600" height="750" referrerpolicy="no-referrer">
+                <span class="photo-slot-overlay" aria-hidden="true">
+                  <svg class="photo-slot-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="11" width="16" height="10" rx="2"/>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                  </svg>
+                  <span class="photo-slot-label">Série Satin</span>
+                  <span class="photo-slot-hint">Assine e libere</span>
+                </span>
+              </a>
+
+              <div class="post-foot">
+                <span>Exclusivo do perfil VIP</span>
+                <a href="#acesso" class="post-unlock-link">Liberar acesso</a>
+              </div>
+            </article>
+
+            <article class="post-card reveal" data-category="fotos">
+              <div class="post-head">
+                <div class="post-author">
+                  <span class="post-mini-avatar">
+                    <img src="./assets/aistudio/image_3c48cea5.png" alt="Victoria Dantas" loading="lazy" width="68" height="68" referrerpolicy="no-referrer">
+                  </span>
+                  <div>
+                    <div class="post-author-name" data-brand-name>Victoria Dantas</div>
+                    <div class="post-author-handle">@victoriadantas</div>
+                  </div>
+                </div>
+                <span class="post-type">Ensaio · Fotos</span>
+              </div>
+
+              <a href="#acesso" class="photo-slot" aria-label="Publicação bloqueada Série Noir — assinar para liberar">
+                <img class="photo-slot-img" src="./src/assets/images/vic_preview_noir_1797480693338.jpg" alt="Prévia protegida Série Noir de Victoria Dantas" loading="lazy" width="600" height="750" referrerpolicy="no-referrer">
+                <span class="photo-slot-overlay" aria-hidden="true">
+                  <svg class="photo-slot-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="11" width="16" height="10" rx="2"/>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                  </svg>
+                  <span class="photo-slot-label">Série Noir</span>
+                  <span class="photo-slot-hint">Assine e libere</span>
+                </span>
+              </a>
+
+              <div class="post-foot">
+                <span>Exclusivo do perfil VIP</span>
+                <a href="#acesso" class="post-unlock-link">Liberar acesso</a>
+              </div>
+            </article>
+
+            <article class="post-card reveal" data-category="videos">
+              <div class="post-head">
+                <div class="post-author">
+                  <span class="post-mini-avatar">
+                    <img src="./assets/aistudio/image_3c48cea5.png" alt="Victoria Dantas" loading="lazy" width="68" height="68" referrerpolicy="no-referrer">
+                  </span>
+                  <div>
+                    <div class="post-author-name" data-brand-name>Victoria Dantas</div>
+                    <div class="post-author-handle">@victoriadantas</div>
+                  </div>
+                </div>
+                <span class="post-type">Registro · Vídeo</span>
+              </div>
+
+              <a href="#acesso" class="photo-slot" aria-label="Publicação bloqueada Série Gold — assinar para liberar">
+                <img class="photo-slot-img" src="./src/assets/images/vic_preview_gold_1797480695322.jpg" alt="Prévia protegida Série Gold de Victoria Dantas" loading="lazy" width="600" height="750" referrerpolicy="no-referrer">
+                <span class="photo-slot-overlay" aria-hidden="true">
+                  <svg class="photo-slot-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="11" width="16" height="10" rx="2"/>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+                  </svg>
+                  <span class="photo-slot-label">Série Gold</span>
+                  <span class="photo-slot-hint">Assine e libere</span>
+                </span>
+              </a>
+
+              <div class="post-foot">
+                <span>Exclusivo do perfil VIP</span>
+                <a href="#acesso" class="post-unlock-link">Liberar acesso</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="trust-line reveal">
+            <span>Direcionamento automático para o Telegram</span>
+            <span aria-hidden="true">·</span>
+            <span>Pagamento criptografado</span>
+            <span aria-hidden="true">·</span>
+            <span>Fatura sem identificação explícita</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 4. RODAPÉ + TEXTOS LEGAIS ANCORADOS -->
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer-row">
+          <span class="wordmark" data-brand-name>Victoria Dantas</span>
+          <nav class="footer-links" aria-label="Links legais">
+            <a href="#termos-de-uso">Termos de Uso</a>
+            <a href="#politica-de-privacidade">Política de Privacidade</a>
+            <a href="#politica-de-reembolso">Política de Reembolso</a>
+          </nav>
+        </div>
+
+        <div class="legal-compact">
+          <details id="termos-de-uso">
+            <summary>Termos de Uso</summary>
+            <p>Acesso permitido apenas para maiores de 18 anos. A licença vitalícia é estritamente pessoal e intransferível, sendo proibida qualquer cópia, captura ou divulgação.</p>
+          </details>
+
+          <details id="politica-de-privacidade">
+            <summary>Política de Privacidade</summary>
+            <p>Esta vitrine não usa cookies, rastreadores nem coleta dados pessoais. Apenas a confirmação +18 fica na sessão do navegador. O pagamento ocorre no checkout externo.</p>
+          </details>
+
+          <details id="politica-de-reembolso">
+            <summary>Política de Reembolso</summary>
+            <p>Por se tratar de entrega digital imediata em passe único, eventuais falhas técnicas ou cobranças em duplicidade são analisadas e resolvidas pelo suporte oficial.</p>
+          </details>
+        </div>
+
+        <div class="footer-meta">
+          <p><strong>Conteúdo exclusivo para maiores de 18 anos.</strong> &copy; <span id="year"></span> Victoria Dantas. Todos os direitos reservados.</p>
+          <p>Conteúdo protegido. Proibida a cópia, o repasse ou a divulgação, sujeita às penas da lei.</p>
+          <p>Suporte: <a id="support-email" href="mailto:centraldealivio@gmail.com">centraldealivio@gmail.com</a></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ======================================================================
+         CONFIGURAÇÕES — EDITE APENAS ESTAS LINHAS
+         ====================================================================== */
+      const CONFIG = {
+        BRAND_NAME: 'Victoria Dantas',
+        LIFETIME_PRICE: 'R$ 17,90',
+        CHECKOUT_URL: 'https://go.pepperpay.com.br/zkwej',
+        SUPPORT_EMAIL: 'centraldealivio@gmail.com'
+      };
+
+      /* Aplica marca, preço vitalício, checkout e e-mail */
+      document.querySelectorAll('[data-brand-name]').forEach(function (el) {
+        el.textContent = CONFIG.BRAND_NAME;
+      });
+
+      var priceEl = document.getElementById('lifetime-price');
+      if (priceEl) priceEl.textContent = CONFIG.LIFETIME_PRICE;
+
+      var checkoutPriceEl = document.getElementById('checkout-price');
+      if (checkoutPriceEl) checkoutPriceEl.textContent = CONFIG.LIFETIME_PRICE;
+
+      document.querySelectorAll('.checkout-link').forEach(function (link) {
+        link.setAttribute('href', CONFIG.CHECKOUT_URL);
+      });
+
+      var supportEl = document.getElementById('support-email');
+      if (supportEl) {
+        supportEl.textContent = CONFIG.SUPPORT_EMAIL;
+        supportEl.setAttribute('href', 'mailto:' + CONFIG.SUPPORT_EMAIL);
+      }
+
+      var yearEl = document.getElementById('year');
+      if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
+      /* Portão +18 com sessionStorage */
+      var AGE_KEY = 'vic_dantas_18_ok';
+      var gate = document.getElementById('age-gate');
+      var site = document.getElementById('site-wrapper');
+      var confirmBtn = document.getElementById('age-confirm');
+
+      function hasVerified() {
+        try { return window.sessionStorage.getItem(AGE_KEY) === 'true'; }
+        catch (e) { return false; }
+      }
+
+      function markVerified() {
+        try { window.sessionStorage.setItem(AGE_KEY, 'true'); }
+        catch (e) { /* Ignora se bloqueado */ }
+      }
+
+      function unlock() {
+        if (gate) gate.setAttribute('hidden', '');
+        if (site) site.removeAttribute('hidden');
+        document.body.classList.remove('gate-locked');
+        initReveal();
+      }
+
+      if (hasVerified()) {
+        unlock();
+      } else if (confirmBtn) {
+        confirmBtn.focus();
+        confirmBtn.addEventListener('click', function () {
+          markVerified();
+          unlock();
+        });
+      }
+
+      /* Abre bloco legal ao clicar no link do rodapé */
+      document.querySelectorAll('.footer-links a').forEach(function (anchor) {
+        anchor.addEventListener('click', function () {
+          var targetId = anchor.getAttribute('href').slice(1);
+          var detail = document.getElementById(targetId);
+          if (detail && detail.tagName === 'DETAILS') {
+            detail.setAttribute('open', '');
+          }
+        });
+      });
+
+      /* Fade-in suave ao rolar */
+      function initReveal() {
+        var nodes = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          nodes.forEach(function (n) { n.classList.add('is-visible'); });
+          return;
+        }
+        var obs = new IntersectionObserver(function (entries, observer) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.04, rootMargin: '0px 0px -16px 0px' });
+        nodes.forEach(function (n) { obs.observe(n); });
+      }
+    })();
+  </script>
+</body>
+</html>
